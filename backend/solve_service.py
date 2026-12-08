@@ -3,7 +3,7 @@
 Solve stream: NDJSON stream of model events/text.
 Supports 5 models and 3 modalities (text, image, image+text).
 
-Prompt / schema synced from experiment_emnlp/run_dla_solve.py:
+Prompt / schema synced from the offline experiment script (run_dla_solve.py):
 - DLA question crops use image-only by default.
 - All models are routed through OpenRouter.
 - final_answer is a string so MCQ labels, decimals, and fractions are preserved.
